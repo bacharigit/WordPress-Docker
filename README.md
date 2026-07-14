@@ -156,17 +156,6 @@ docker pull bacharidocker/mywordpress:latest
 
 ---
 
-## Future Improvements
-
-- HTTPS support with Nginx Reverse Proxy
-- Automatic SSL certificates using Let's Encrypt
-- Health checks
-- CI/CD using GitHub Actions
-- Kubernetes deployment
-- Image optimization and security hardening
-
----
-
 ## License
 
 This project is licensed under the MIT License.
