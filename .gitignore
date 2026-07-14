@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Vim
+*.swp
+
+# VS Code
+.vscode/
+
+# JetBrains IDEs
+.idea/
+
+# Environment files
+.env
+
+# Logs
+*.log
